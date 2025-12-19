@@ -1,0 +1,47 @@
+{
+  "name": "claude-code-router",
+  "version": "1.0.0",
+  "description": "A lightweight router that proxies Claude Code requests to different Anthropic-compatible providers",
+  "module": "index.ts",
+  "type": "module",
+  "bin": {
+    "ccr": "./cli.ts",
+    "claude-code-router": "./cli.ts"
+  },
+  "scripts": {
+    "start": "bun run index.ts",
+    "dev": "bun --hot index.ts",
+    "test": "bun test",
+    "setup": "bun run ./scripts/setup.ts",
+    "build": "bun build ./index.ts --outdir ./dist --target bun --minify",
+    "compile": "bun build ./cli.ts --compile --outfile ./ccr --minify"
+  },
+  "keywords": [
+    "claude-code",
+    "router",
+    "anthropic",
+    "ai",
+    "proxy"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "bun-types": "latest"
+  },
+  "devDependencies": {
+    "@types/bun": "latest"
+  },
+  "files": [
+    "index.ts",
+    "cli.ts",
+    "src/",
+    "scripts/",
+    "ccr.config.example.json",
+    "README.md",
+    "dist/"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/yourusername/claude-code-router.git"
+  }
+}

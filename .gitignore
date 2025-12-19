@@ -1,0 +1,113 @@
+# Dependencies (bun install)
+node_modules/
+*.bun-build
+
+# Build output
+out/
+dist/
+*.tgz
+
+# Compiled executables (Bun --compile output)
+/ccr
+*.exe
+*.bin
+
+# Code coverage
+coverage/
+*.lcov
+.nyc_output/
+
+# Logs
+logs/
+*.log
+report.[0-9]_.[0-9]_.[0-9]_.[0-9]_.json
+
+# Environment variables
+.env
+.env.*
+!.env.example
+!.env.test
+
+# Local configuration files (contains secrets)
+ccr.config.json
+ccr.config.local.json
+
+# Caches
+.cache/
+.eslintcache/
+*.tsbuildinfo
+*.tsbuildinfo.*
+.bun-cache/
+.bun-install-cache/
+*.bun
+
+# IDE specific
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.mhistory/
+*.code-workspace
+
+# macOS
+.DS_Store
+._.DS_Store
+.Spotlight-V100
+.Trashes
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+
+# Lock files
+bun.lockb
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# TypeScript declaration files (when generated)
+*.d.ts
+!node_modules/@types/**/*.d.ts
+
+# Temporary files
+*.tmp
+*.temp
+.TMP
+.TEMP
+
+# Docker
+.Dockerfile
+docker-compose.yml
+
+# Bun build artifacts
+/build/
+/compiled/
+
+# Test artifacts
+test-results/
+playwright-report/
+
+# Framework cache directories
+.kit/
+.next/
+.nuxt/
+.vercel/
+.svelte-kit/
+
+# PyEnv
+.python-version
+
+# Vim
+[._]*.s[a-w][a-z]
+[._]s[a-w][a-z]
+*.un~
+*~
+
+# Project specific runtime files
+ccr.log
+ccr.pid

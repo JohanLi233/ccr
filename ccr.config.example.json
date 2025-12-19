@@ -1,0 +1,40 @@
+{
+  "listen": {
+    "host": "127.0.0.1",
+    "port": 8345,
+    "basePath": "/anthropic"
+  },
+  "providers": {
+    "deepseek": {
+      "baseUrl": "https://api.deepseek.com/anthropic",
+      "authToken": "REPLACE_WITH_DEEPSEEK_TOKEN",
+      "models": ["deepseek-chat"]
+    },
+    "minimax": {
+      "baseUrl": "https://api.minimaxi.com/anthropic",
+      "authToken": "REPLACE_WITH_MINIMAX_TOKEN",
+      "models": [
+        {
+          "id": "minimax-m2",
+          "upstreamModel": "MiniMax-M2",
+          "aliases": ["MiniMax-M2"]
+        }
+      ]
+    },
+    "volces": {
+      "baseUrl": "https://ark.cn-beijing.volces.com/api/coding",
+      "authToken": "REPLACE_WITH_VOLCES_TOKEN",
+      "models": [
+        {
+          "id": "deepseek-v3.2",
+          "upstreamModel": "deepseek-v3.2"
+        },
+        {
+          "id": "doubao-seed-code",
+          "upstreamModel": "Doubao-Seed-Code"
+        }
+      ]
+    }
+  },
+  "defaultModel": "deepseek-chat"
+}
